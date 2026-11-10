@@ -1,0 +1,21 @@
+[project]
+name = "integrity-weekly-03-a-rate-is-a-statistic-not-a-fact"
+version = "1.0.0"
+description = "A rate is a statistic, not a fact: runnable integrity engineering code with tests"
+requires-python = ">=3.11"
+authors = [{ name = "Felipe Rocha" }]
+license = { text = "MIT" }
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B"]
+ignore = ["B905"]
+
+[tool.ruff.lint.per-file-ignores]
+# Scripts keep their data first and the published lines together, as shown in the posts.
+"code/*.py" = ["E402"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

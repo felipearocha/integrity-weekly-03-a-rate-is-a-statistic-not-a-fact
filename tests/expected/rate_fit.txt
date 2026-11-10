@@ -1,0 +1,4 @@
+first to last   0.116 mm/yr  14.5 years
+last interval   0.170 mm/yr   9.9 years
+fit, 8 readings 0.108 mm/yr  15.7 years
+95% interval    0.096 to 0.120
